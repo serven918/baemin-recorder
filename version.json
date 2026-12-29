@@ -1,12 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.1",
-  "file": "baemin-recorder-1.4.1.apk",
-  "sha256": "c88a1e0557cfc43a5587a0e37bb0a9d1b82391ba6d819768e47afe1d7dfec616",
+  "versionCode": 11,
+  "versionName": "1.4.2",
+  "file": "baemin-recorder-1.4.2.apk",
+  "sha256": "e746e3579a1a035f275255c5141429b912a04904831f770b59359252f9891e5f",
   "notes": [
-    "分清接单 / 拒单 / 过期 / 没接",
-    "可以打开配送软件时自动开始记录（默认关）",
-    "停下后自动上传",
-    "列出还缺的画面"
+    "清单里多了几种还没录到的画面",
+    "录着的时候软件被系统重启，也会按时自动停"
   ]
 }
