@@ -1,10 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.1",
-  "file": "baemin-recorder-1.7.1.apk",
-  "sha256": "1d612544c5d8884c5e70eaf5cefd1bfcdd3b2df60326e9ce9b487d55c110eb20",
+  "versionCode": 16,
+  "versionName": "1.7.2",
+  "file": "baemin-recorder-1.7.2.apk",
+  "sha256": "8ff752259cc791fc515868c6391e1a28381bc7afe486ab7d6ac9796e83e18fbe",
   "notes": [
-    "打开 배민 或 쿠팡이츠 就自动记录，不用再点开始",
-    "自己点“停止”后会一直停着，直到再点“开始”"
+    "红色“错”按钮默认不显示，要用时在主页打开；离开배민、쿠팡이츠 马上收起。"
   ]
 }
